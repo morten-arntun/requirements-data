@@ -1,0 +1,114 @@
+{
+  "schemaVersion": "1.4",
+  "header": {
+    "fileType": "subject",
+    "createdAt": "2026-12-30T22:27:19Z",
+    "generator": {
+      "name": "requirements-library",
+      "version": "0.2.0"
+    },
+    "libraryId": "de300000-0000-4000-8000-000000000001",
+    "title": "AK Adgangskontroll",
+    "redacted": false
+  },
+  "library": {
+    "id": "de300000-0000-4000-8000-000000000001",
+    "name": "Demobibliotek (fiktive data)",
+    "prefix": "DEMO",
+    "description": "Fiktive krav for testing. Ikke bruk i prosjekter.",
+    "createdAt": "2026-11-02T08:01:00Z",
+    "lastChange": "2026-11-02T08:01:00Z"
+  },
+  "categories": [
+    {
+      "id": "de300000-0000-4000-8000-000000000003",
+      "name": "Adgangskontroll",
+      "subjectPrefix": "AK",
+      "nextSequenceNumber": 3,
+      "lastChange": "2026-11-02T08:17:00Z"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "de300000-0000-4000-8000-00000000000e",
+      "code": "DEMO-AK-0001",
+      "primarySubjectAreaId": "de300000-0000-4000-8000-000000000003",
+      "createdAt": "2026-11-02T08:14:00Z",
+      "lastChange": "2026-11-02T08:15:00Z"
+    },
+    {
+      "id": "de300000-0000-4000-8000-000000000010",
+      "code": "DEMO-AK-0002",
+      "primarySubjectAreaId": "de300000-0000-4000-8000-000000000003",
+      "createdAt": "2026-11-02T08:16:00Z",
+      "lastChange": "2026-11-02T08:25:00Z"
+    }
+  ],
+  "requirementVersions": [
+    {
+      "id": "de300000-0000-4000-8000-00000000000f",
+      "requirementId": "de300000-0000-4000-8000-00000000000e",
+      "versionNumber": 1,
+      "status": "published",
+      "title": "Dørstyring ved brannalarm",
+      "text": "Ved brannalarm skal dører i rømningsvei låses opp automatisk, se figuren.",
+      "obligation": "shall",
+      "verificationMethod": "test",
+      "contentBlocks": [
+        {
+          "id": "de300000-0000-4000-8000-00000000000d",
+          "type": "illustration",
+          "title": "Signalvei",
+          "role": "informative",
+          "altText": "Kontroller koblet til brannsentral med stiplet signallinje",
+          "format": "svg",
+          "content": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 120\" width=\"320\" height=\"120\">\n<rect x=\"10\" y=\"40\" width=\"80\" height=\"40\" fill=\"#e8f0fe\" stroke=\"#1a56db\"/><text x=\"50\" y=\"65\" font-size=\"12\" text-anchor=\"middle\">Kontroller</text>\n<line x1=\"90\" y1=\"60\" x2=\"220\" y2=\"60\" stroke=\"#333\" stroke-dasharray=\"4 3\"/>\n<rect x=\"220\" y=\"40\" width=\"90\" height=\"40\" fill=\"#fef3c7\" stroke=\"#b45309\"/><text x=\"265\" y=\"65\" font-size=\"12\" text-anchor=\"middle\">Brannsentral</text>\n</svg>",
+          "sanitizationVersion": "svg-static-1"
+        }
+      ],
+      "author": {
+        "name": "Demo Testesen",
+        "title": "Fiktiv rådgiver byggautomasjon"
+      },
+      "revisionComment": "Første publisering",
+      "createdAt": "2026-11-02T08:14:00Z",
+      "publishedAt": "2026-11-02T08:15:00Z",
+      "lastChange": "2026-11-02T08:15:00Z"
+    },
+    {
+      "id": "de300000-0000-4000-8000-000000000011",
+      "requirementId": "de300000-0000-4000-8000-000000000010",
+      "versionNumber": 1,
+      "status": "published",
+      "title": "Logging av adgang",
+      "text": "Alle adgangsforsøk bør logges med tidspunkt, kort-ID og dør.",
+      "obligation": "should",
+      "verificationMethod": "document_review",
+      "author": {
+        "name": "Demo Testesen",
+        "title": "Fiktiv rådgiver byggautomasjon"
+      },
+      "revisionComment": "Første publisering",
+      "createdAt": "2026-11-02T08:16:00Z",
+      "publishedAt": "2026-11-02T08:17:00Z",
+      "lastChange": "2026-11-02T08:17:00Z"
+    },
+    {
+      "id": "de300000-0000-4000-8000-00000000001a",
+      "requirementId": "de300000-0000-4000-8000-000000000010",
+      "versionNumber": 2,
+      "status": "draft",
+      "title": "Logging av adgang",
+      "text": "Alle adgangsforsøk bør logges med tidspunkt, kort-ID og dør.",
+      "obligation": "should",
+      "verificationMethod": "document_review",
+      "author": {
+        "name": "Demo Testesen",
+        "title": "Fiktiv rådgiver byggautomasjon"
+      },
+      "createdAt": "2026-11-02T08:25:00Z",
+      "lastChange": "2026-11-02T08:25:00Z"
+    }
+  ],
+  "relations": []
+}

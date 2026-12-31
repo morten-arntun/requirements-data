@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "1.4",
+  "header": {
+    "fileType": "package",
+    "createdAt": "2026-12-30T22:27:19Z",
+    "generator": {
+      "name": "requirements-library",
+      "version": "0.2.0"
+    },
+    "libraryId": "de300000-0000-4000-8000-000000000001",
+    "title": "DEMO-PAKKE Demopakke byggautomasjon",
+    "redacted": false
+  },
+  "library": {
+    "id": "de300000-0000-4000-8000-000000000001",
+    "name": "Demobibliotek (fiktive data)",
+    "prefix": "DEMO",
+    "description": "Fiktive krav for testing. Ikke bruk i prosjekter.",
+    "createdAt": "2026-11-02T08:01:00Z",
+    "lastChange": "2026-11-02T08:01:00Z"
+  },
+  "packages": [
+    {
+      "id": "d47b3564-4f98-4e17-945e-5d7a59db669a",
+      "code": "DEMO-PAKKE",
+      "name": "Demopakke byggautomasjon",
+      "description": "Fiktiv kravpakke",
+      "createdAt": "2026-11-02T08:26:00Z",
+      "lastChange": "2026-11-02T08:34:00Z"
+    }
+  ],
+  "packageVersions": [
+    {
+      "id": "78a9df75-d95b-4f5e-b271-64404a11991c",
+      "packageId": "d47b3564-4f98-4e17-945e-5d7a59db669a",
+      "versionNumber": 1,
+      "status": "published",
+      "items": [
+        {
+          "kind": "section",
+          "title": "Byggautomasjon",
+          "children": [
+            {
+              "kind": "requirement",
+              "requirementVersionId": "de300000-0000-4000-8000-000000000006"
+            },
+            {
+              "kind": "requirement",
+              "requirementVersionId": "de300000-0000-4000-8000-000000000009"
+            },
+            {
+              "kind": "requirement",
+              "requirementVersionId": "de300000-0000-4000-8000-00000000000c"
+            }
+          ]
+        },
+        {
+          "kind": "section",
+          "title": "Sikkerhet",
+          "children": [
+            {
+              "kind": "requirement",
+              "requirementVersionId": "de300000-0000-4000-8000-00000000000f"
+            },
+            {
+              "kind": "requirement",
+              "requirementVersionId": "de300000-0000-4000-8000-000000000013"
+            }
+          ]
+        }
+      ],
+      "author": {
+        "name": "Demo Testesen",
+        "title": "Fiktiv rådgiver byggautomasjon"
+      },
+      "revisionComment": "Første versjon av demopakken",
+      "createdAt": "2026-11-02T08:26:00Z",
+      "publishedAt": "2026-11-02T08:34:00Z",
+      "lastChange": "2026-11-02T08:34:00Z"
+    }
+  ]
+}
